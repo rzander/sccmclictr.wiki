@@ -10,19 +10,22 @@ Example for a Silent installation: `"Client Center for Configuration Manager_v1.
 
 ## Plugins
 Plugins are extensions stored in an external File (.dll). You can remove a such a plugin by removing the file.
-* Plugin_AMTTools.dll ; Intel vPro KVMViewer ; This plugin will download additional Files from the Internet.
-* Plugin_AppV46.dll ; Show installed App-V 4.6 packages
-* Plugin_CMRemote.dll ; ConfigMgr Remote Tools ; ConfigMgr Console is reqired
-* Plugin_CMResourceExplorer.dll ; ConfigMgr Resource Explorer ; ConfigMgr Console is reqired
-* Plugin_CompMgmt.dll ; start ComputerManager
-* Plugin_EnablePSRemoting.dll ; enable PSRemoting over WMI
-* Plugin_Explorer.dll ; Access some predefined Shares
-* Plugin_FEP.dll ; Defender Actions ( Enable/Disable and Quick/Full Scan)
-* Plugin_MSInfo32.dll ; start MSInfo32
-* Plugin_MSRA.dll ; Remote Assistance
-* Plugin_PSScripts.dll ; Run custom PowerShell script from the PSScripts directory
-* Plugin_RDP.dll ; start MSTSC
-* Plugin_Regedit.dll ; start Regedit
-* Plugin_RuckZuck.dll ; install Software from the RuckZuck.tool repository
-* Plugin_SelfUpdate.dll ; Check for ClientCenter updates
-* Plugin_StatusMessageViewer.dll ; ConfigMgr StatusMessage Viewer ; ConfigMgr Console is reqired
+
+| File       | Comment           | Internet  | CM Console | Donators only |
+| ------------- |:-------------| :-----|:-----|:-----|
+| Plugin_AMTTools.dll | Intel vPro KVMViewer | X | - | X |
+| Plugin_AppV46.dll | Show installed App-V 4.6 packages | - | - | X |
+| Plugin_CMRemote.dll | ConfigMgr Remote Tools | - | X | X |
+| Plugin_CMResourceExplorer.dll | ConfigMgr Resource Explorer | - | X | X |
+| Plugin_CompMgmt.dll | start ComputerManager| - | - | X |
+| Plugin_EnablePSRemoting.dll | enable PSRemoting over WMI| - | - | - |
+| Plugin_Explorer.dll | Access some predefined Shares| - | - | X |
+| Plugin_FEP.dll | Defender Actions ( Enable/Disable and Quick/Full Scan)| - | - | X |
+| Plugin_MSInfo32.dll | start MSInfo32| - | - | X |
+| Plugin_MSRA.dll | Remote Assistance| - | - | X |
+| Plugin_PSScripts.dll | Run custom PowerShell script from the PSScripts Directory| - | - | - |
+| Plugin_RDP.dll | start MSTSC| - | - | X |
+| Plugin_Regedit.dll | start Regedit| - | - | X |
+| Plugin_RuckZuck.dll | install Software from the RuckZuck.tool repository| X | - | - |
+| Plugin_SelfUpdate.dll | Check for ClientCenter updates| X | - | - |
+| Plugin_StatusMessageViewer.dll | ConfigMgr StatusMessage Viewer | - | X | X |
