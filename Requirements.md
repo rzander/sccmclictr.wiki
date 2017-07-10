@@ -7,7 +7,7 @@
 
 # Free vs. Donators Version
 Donators will recieve a key to enable some additional Features:
-* Skip the License start Screen
+* Skip the License start screen
 * the Name of Donator will be visible on the Title of the Tool
 * The following Plugins will be greyed out on the free Version:
     * App-V 4.6 (Tools Menu)
