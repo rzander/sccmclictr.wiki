@@ -9,11 +9,12 @@ Example for a Silent installation: `"Client Center for Configuration Manager_v1.
 # Customization
 
 ## Plugins
-Plugins are extensions stored in an external File (.dll). You can remove a such a plugin by removing the file.
+Plugins are extensions stored in an external File (.dll). You can remove a such a plugin by removing the file.  
+The following list shows all Default-Plugins and their requirements:
 
-| File       | Comment           | Internet  | CM Console | Donators only |
-| ------------- |:-------------| :-----|:-----|:-----|
-| Plugin_AMTTools.dll | Intel vPro KVMViewer | X | - | X |
+| File       | Comment           | Internet|CM Console|Donator|
+| ------------- |:-------------| :--:|:--:|:--:|
+| Plugin_AMTTools.dll | Intel vPro KVMViewer | (X) | - | X |
 | Plugin_AppV46.dll | Show installed App-V 4.6 packages | - | - | X |
 | Plugin_CMRemote.dll | ConfigMgr Remote Tools | - | X | X |
 | Plugin_CMResourceExplorer.dll | ConfigMgr Resource Explorer | - | X | X |
@@ -29,3 +30,6 @@ Plugins are extensions stored in an external File (.dll). You can remove a such 
 | Plugin_RuckZuck.dll | install Software from the RuckZuck.tool repository| X | - | - |
 | Plugin_SelfUpdate.dll | Check for ClientCenter updates| X | - | - |
 | Plugin_StatusMessageViewer.dll | ConfigMgr StatusMessage Viewer | - | X | X |
+
+Example:
+If you do not want that ClientCenter checks for updates over the internet, delete the File "Plugin_SelfUpdate.dll"
