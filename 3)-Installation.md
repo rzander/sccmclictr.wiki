@@ -39,6 +39,32 @@ If you do not want that ClientCenter checks for updates over the internet, delet
 ## SCCMCliCtrWPF.exe.config
 The SCCMCliCtrWPF.exe.config (located in C:\Program Files\Client Center for Configuration Manager\ ) contains configuration Options in an XML format.
 ### AdhocInv
+**"Adhoc Inventory"** Actions under *"Inventory\Inventory data\"* shows a list of common WMI queries which can be configured in the AdhocInv section:
+```
+<setting name="AdhocInv" serializeAs="Xml">
+	<value>
+		<ArrayOfString xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+            xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+			<string>Operating System|root\cimv2|SELECT Caption FROM Win32_OperatingSystem</string>
+			<string>OS Build|root\cimv2|SELECT BuildNumber FROM Win32_OperatingSystem</string>
+			<string>OS Architecture|root\cimv2|SELECT VariableValue FROM  Win32_Environment WHERE Name='PROCESSOR_ARCHITECTURE' AND UserName='&lt;SYSTEM&gt;'</string>
+			<string>PC Manufacturer|root\cimv2|SELECT Manufacturer FROM Win32_ComputerSystem</string>
+			<string>LastHWInv|Root\CCM\Scheduler|SELECT LastTriggerTime FROM CCM_Scheduler_History WHERE ScheduleID='{00000000-0000-0000-0000-000000000001}' and UserSID='Machine'</string>
+			<string>LastSWInv|Root\CCM\Scheduler|SELECT LastTriggerTime FROM CCM_Scheduler_History WHERE ScheduleID='{00000000-0000-0000-0000-000000000002}' and UserSID='Machine'</string>
+			<string>LastDDR|Root\CCM\Scheduler|SELECT LastTriggerTime FROM CCM_Scheduler_History WHERE ScheduleID='{00000000-0000-0000-0000-000000000003}' and UserSID='Machine'</string>
+			<string>LastMachinePolicyRequest|Root\CCM\Scheduler|SELECT LastTriggerTime FROM CCM_Scheduler_History WHERE ScheduleID='{00000000-0000-0000-0000-000000000021}' and UserSID='Machine'</string>
+			<string>LastReboot|root\cimv2|SELECT LastBootUpTime FROM Win32_OperatingSystem</string>
+			<string>InstallDate|root\cimv2|SELECT InstallDate FROM Win32_OperatingSystem</string>
+			<string>CurrentUser|root\cimv2|SELECT Username FROM Win32_ComputerSystem</string>
+			<string>PrimaryUsers|ROOT\ccm\Policy\Machine\ActualConfig|SELECT * FROM CCM_UserAffinity WHERE IsUserAffinitySet = 'True'</string>
+			<string>FreeDiskSpace on C: (Bytes)|ROOT\cimv2|SELECT FreeSpace FROM Win32_LogicalDisk WHERE DeviceID='C:'</string>
+			<string>DiskSpace on C: (Bytes)|ROOT\cimv2|SELECT Size FROM Win32_LogicalDisk WHERE DeviceID='C:'</string>
+			<string>Running Executions|root\CCM\SoftMgmtAgent|select MIFPackageName, RequestID, programID, ReceivedTime, SuspendReboot, advertid, contentid, RunningState, State from ccm_executionrequestex</string>
+		</ArrayOfString>
+	</value>
+</setting>
+
+```
 ### AgentInstallPS
 ### ServicesHighlited
 ### RegisterDLLs
