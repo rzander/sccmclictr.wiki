@@ -2,7 +2,7 @@
 The installer executable contains the x86 and the x64 WindowsInstaller package. All Parameters on the executable will be passed to the MSI.  
 
 The following MSI Properties exists:
-* **CONSOLEEXTENSION** (Default Value: TRUE= ; Regsiter the ConfigMgr Console Extension
+* **CONSOLEEXTENSION** (Default Value: TRUE= ; Register the ConfigMgr Console Extension
 * **LICENSEE** (Default Value: "Trial") ; Name of the Donator
 * **LICENSEKEY** (Default Value: "") ; Donators Key
 
