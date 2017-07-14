@@ -35,3 +35,14 @@ The following list shows all Default-Plugins and their requirements:
 
 Example:
 If you do not want that ClientCenter checks for updates over the internet, delete the File "Plugin_SelfUpdate.dll"
+
+## SCCMCliCtrWPF.exe.config
+The SCCMCliCtrWPF.exe.config (located in C:\Program Files\Client Center for Configuration Manager\ ) contains configuration Options in an XML format.
+### AdhocInv
+### AgentInstallPS
+### ServicesHighlited
+### RegisterDLLs
+### WinRMPort
+### AgentInstallSiteCode
+### AgentInstallMP
+
