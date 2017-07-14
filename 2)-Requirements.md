@@ -6,7 +6,7 @@
 * You must have local Admin rights on the target systems.
 
 # Free vs. Donators Version
-Donators will recieve a key to enable some additional Features:
+ClientCenter is an OpenSource Project and has no Commercial interrests. But I'm happy to have many Users that are willing to support this project with a Donation. To give something back, Donators will recieve a key to enable some additional Features:
 * Skip the License start screen
 * the Name of Donator will be visible on the Title of the Tool
 * The following Plugins will be greyed out on the free Version:
@@ -21,6 +21,12 @@ Donators will recieve a key to enable some additional Features:
     * MS Remote Assistance (Tools Menu and "Custom Action" Ribbon)
     * MSTSC (Tools Menu and "Custom Action" Ribbon)
     * Regedit (Tools Menu)
+
+If you or your company is not able to donate money, you can also support this Project on other ways (e.g. by creating documentations, reviews or some lines of code ). Feel free to contact me (rzander)...
+
+The minimum ammount to get the listed benefits is 10$.. If you want't something Special (e.g. a special Name in the Title), make a very generous donation...
+
+> Note: **A donation does not grant you support or warranty and it's not a license contract.**
 
 # Required minimum configuration:
 * Enable and Configure WinRM (Command: winrm quickconfig). Check out: "Installation and Configuration for Windows Remote Management" for more information.
