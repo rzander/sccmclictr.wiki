@@ -6,7 +6,7 @@
 * You must have local Admin rights on the target systems.
 
 # Free vs. Donators Version
-ClientCenter is an OpenSource Project and has no Commercial interrests. But I'm happy to have many Users that are willing to support this project with a Donation. To give something back, Donators will recieve a key to enable some additional Features:
+ClientCenter is an OpenSource Project and has no Commercial interests. But I'm happy to have many Users that are willing to support this project with a Donation. To give something back, Donators will receive a key to enable some additional Features:
 * Skip the License start screen
 * the Name of Donator will be visible on the Title of the Tool
 * The following Plugins will be greyed out on the free Version:
@@ -24,7 +24,7 @@ ClientCenter is an OpenSource Project and has no Commercial interrests. But I'm 
 
 If you or your company is not able to donate money, you can also support this Project on other ways (e.g. by creating documentations, reviews or some lines of code ). Feel free to contact me (rzander)...
 
-The minimum ammount to get the listed benefits is 10$.. If you want't something Special (e.g. a special Name in the Title), make a very generous donation...
+The minimum amount to get the listed benefits is 10$.. If you want something Special (e.g. a special Name in the Title), make a very generous donation...
 
 > Note: **A donation does not grant you support or warranty and it's not a license contract.**
 
@@ -36,6 +36,3 @@ The minimum ammount to get the listed benefits is 10$.. If you want't something 
 * [Authentication for Remote Connections (WinRM)](http://msdn.microsoft.com/en-us/library/windows/desktop/aa384295(v=vs.85).aspx)
 * [Unable to Connect WinRM because authentication packets are over 16k](https://sccmclictr.codeplex.com/workitem/1124)
 * [Use Configuration Manager 2012 Compliance Settings to Enable WinRM](http://mnscug.org/blogs/sherry-kissinger/307-compliance-setting-to-enable-winrm-updated)
-
-Potential further configuration in some environments:
-* (future note to enter info about maxtokensize and HTTP Parameters reg config - will come back to this - SCCMAdmin)
