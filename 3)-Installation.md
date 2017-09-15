@@ -6,9 +6,17 @@ The following MSI Properties exists:
 * **LICENSEE** (Default Value: "Trial") ; Name of the Donator
 * **LICENSEKEY** (Default Value: "") ; Donators Key
 
-Example for a silent installation: `"Client Center for Configuration Manager_v1.0.3.7.exe" /q`
+Example for a silent installation: `"Client Center for Configuration Manager_v1.0.3.8.exe" /q`
 
 # Customization
+## Extract MSI from EXE
+The instalation .exe contains an X86 and x64 MSI. To extract the MSI, call the .exe with the Parameter:
+`/Extract:<targetPath>`
+
+Example: `"Client Center for Configuration Manager_v1.0.3.8.exe" /extract:c:\temp`
+
+### Install extracted MSI
+To install the extracted MSI, you have to add the Parameter `SETUPEXEDIR=1` otherwise you will get the error `This package can only be run from a bootstrapper.`
 
 ## Plugins
 Plugins are extensions stored in an external File (.dll). You can remove a such a plugin by removing the file.  
