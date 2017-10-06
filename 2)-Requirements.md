@@ -26,6 +26,8 @@ If you or your company is not able to donate money, you can also support this Pr
 
 The minimum amount to get the listed benefits is 10$.. If you want something Special (e.g. a special Name in the Title), make a very generous donation...
 
+[![paypal](https://www.paypalobjects.com/en_US/CH/i/btn/btn_donateCC_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=TLTFJHYA69VHU)
+
 > Note: **A donation does not grant you support or warranty and it's not a license contract.**
 
 # Required minimum configuration:
