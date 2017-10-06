@@ -22,7 +22,7 @@ To install the extracted MSI, you have to add the Parameter `SETUPEXEDIR=1` othe
 Plugins are extensions stored in an external File (.dll). You can remove a such a plugin by removing the file.  
 The following list shows all Default-Plugins and their requirements:
 
-| File       | Comment           | Internet|CM Console|Donator|
+| File       | Comment           | Internet|CM Console|Donator*|
 | ------------- |:-------------| :--:|:--:|:--:|
 | Plugin_AMTTools.dll | Intel vPro KVMViewer | (X) | - | - |
 | Plugin_AppV46.dll | Show installed App-V 4.6 packages | - | - | X |
@@ -40,6 +40,9 @@ The following list shows all Default-Plugins and their requirements:
 | Plugin_RuckZuck.dll | install Software from the RuckZuck.tool repository| X | - | - |
 | Plugin_SelfUpdate.dll | Check for ClientCenter updates| X | - | - |
 | Plugin_StatusMessageViewer.dll | ConfigMgr StatusMessage Viewer | - | X | X |
+
+*) You have to make a donation (>10$) to activate these Features  
+[![paypal](https://www.paypalobjects.com/en_US/CH/i/btn/btn_donateCC_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=TLTFJHYA69VHU)  
 
 Example:
 If you do not want that ClientCenter checks for updates over the internet, delete the File "Plugin_SelfUpdate.dll"
