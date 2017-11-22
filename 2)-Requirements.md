@@ -1,6 +1,6 @@
 # Pre-requisite software
 * Windows Management Framework 4.0 (PowerShell 4) on the Host and on the target System.
-* .NET Framework 4.5
+* .NET Framework 4.6
 
 # Required permissions:
 * You must have local Admin rights on the target systems.
