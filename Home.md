@@ -4,4 +4,4 @@ The tool is designed for IT Professionals to troubleshoot ConfigMgr Agent relate
 
 The Wiki here is used to provide information/documentation for Installation, Troubleshooting and documenting specific functions of sccmclictr.
 
-![](http://download-codeplex.sec.s-msft.com/Download?ProjectName=sccmclictr&DownloadId=770892)
+![](https://cloud.githubusercontent.com/assets/11909453/24622767/71bcbde4-18a6-11e7-8fcd-5c2b4a3703e7.png)
