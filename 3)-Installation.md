@@ -47,6 +47,9 @@ The following list shows all Default-Plugins and their requirements:
 Example:
 If you do not want that ClientCenter checks for updates over the internet, delete the File "Plugin_SelfUpdate.dll"
 
+# Optional Configuration
+Since v1.0.4.2 if you want to make use of the App-V 4.6 plugin, you will need to explicitly put it into your build as it is no longer included by default. For more info see Issue [60](https://github.com/rzander/sccmclictr/issues/60).
+
 ## SCCMCliCtrWPF.exe.config
 The SCCMCliCtrWPF.exe.config (located in C:\Program Files\Client Center for Configuration Manager\ ) contains configuration Options in an XML format.
 ### AdhocInv
