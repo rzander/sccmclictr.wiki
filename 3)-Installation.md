@@ -25,7 +25,7 @@ The following list shows all Default-Plugins and their requirements:
 | File       | Comment           | Internet|CM Console|Donator*|
 | ------------- |:-------------| :--:|:--:|:--:|
 | Plugin_AMTTools.dll | Intel vPro KVMViewer | (X) | - | - |
-| Plugin_AppV46.dll | Show installed App-V 4.6 packages | - | - | X |
+| _Plugin_AppV46.dll_ | _Show installed App-V 4.6 packages_ | - | - | (X) |_
 | Plugin_CMRemote.dll | ConfigMgr Remote Tools | - | X | X |
 | Plugin_CMResourceExplorer.dll | ConfigMgr Resource Explorer | - | X | X |
 | Plugin_CompMgmt.dll | start ComputerManager| - | - | X |
